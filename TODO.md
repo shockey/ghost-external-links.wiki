@@ -2,6 +2,7 @@ TODO
 - Complete building the functions in the installer
   - collectWhitelist
   - stageSource
+    - implement minifier
   - installScript
   - injectReferences
   - removeScript
