@@ -8,3 +8,4 @@ TODO
   - scrubReferences
 - Fix installer test mode checks
 - Rewrite installer to be more functional: use local vars, returns, pass around variables in the calls
+- Prompt the user for the relative path to a Ghost installation, instead of making assumptions
