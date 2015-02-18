@@ -1,6 +1,5 @@
 TODO
 - Complete building the functions in the installer
-  - collectWhitelist
   - stageSource
     - implement minifier
   - installScript
@@ -8,7 +7,5 @@ TODO
   - removeScript
   - scrubReferences
   - cleanupFiles
-- Fix installer file presence check (currently always fails)
-- Build a check for jQuery into the script, exit and complain to the console otherwise
-- Fix installer test mode checks (currently limited by the use of local vars in functions)
-
+- Fix installer test mode checks
+- Rewrite installer to be more functional: use local vars, returns, pass around variables in the calls
